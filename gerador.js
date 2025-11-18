@@ -17,14 +17,14 @@ const responseSchema = {
             "nome": { "type": "STRING", "description": "Nome da tecnologia (ex: React, MongoDB)." },
             "descricao": { "type": "STRING", "description": "Descrição concisa da tecnologia." },
             "data_criacao": { "type": "STRING", "description": "Ano de criação/lançamento (ex: '2013')." },
-            "link_oficial": { "type": "STRING", "description": "URL oficial ou de documentação principal." },
+            "link": { "type": "STRING", "description": "URL oficial ou de documentação principal." },
             "tags": {
                 "type": "ARRAY",
                 "description": "Array de 3 a 5 strings que categorizam a tecnologia (ex: 'frontend', 'banco de dados', 'framework', 'linguagem de programação').",
                 "items": { "type": "STRING" }
             }
         },
-        "required": ["nome", "descricao", "data_criacao", "link_oficial", "tags"]
+        "required": ["nome", "descricao", "data_criacao", "link", "tags"]
     }
 };
 
