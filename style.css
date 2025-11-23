@@ -32,10 +32,15 @@ header {
 }
 
 header h1 {
-    font-size: 1.5rem; /* Tamanho da fonte */
+    font-size: 1.7rem; /* Tamanho da fonte */
     margin: 0; /* Remove a margem padrão */
     font-weight: 500; /* Peso da fonte (médio) */
     white-space: nowrap; /* Impede a quebra de linha do texto */
+}
+
+header h2 {
+    font-size: 1.3rem;
+    margin: 0;
 }
 
 div input {
@@ -189,7 +194,7 @@ article a:hover {
 
     header h1 { /* Estilos para o h1 no cabeçalho em telas menores */
         text-align: center; /* Centraliza o texto */
-        margin-bottom: 1rem; /* Adiciona margem inferior */
+        /*margin-bottom: 1rem; /* Adiciona margem inferior */
     }
 
     div input { /* Estilos para o input em telas menores */
